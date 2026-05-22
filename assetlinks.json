@@ -1,0 +1,17 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.prajasakti_mobile",
+      "sha256_cert_fingerprints": [
+        "7C:49:76:29:0D:92:E4:7D:1B:69:91:87:1E:31:E5:74:E6:B0:BC:58:A2:B1:5F:C8:84:6B:36:86:B0:CC:58:C7",
+        "FA:C6:17:45:DC:09:03:78:6F:B9:ED:E6:2A:96:2B:39:9F:73:48:F0:BB:6F:89:9B:83:32:66:75:91:03:3B:9C",
+        "51:2E:B7:3F:C4:B9:D8:CD:9A:A9:53:7F:61:7F:6B:88:35:EE:D9:53:B5:93:55:45:2D:25:9E:7A:C5:6D:9F:44",
+        "58:70:63:97:1D:9C:53:34:FD:FA:B9:E1:18:91:41:D7:CE:42:1E:97:93:84:C2:57:0C:D9:9E:A3:1B:7D:8B:ED"
+      ]
+    }
+  }
+]

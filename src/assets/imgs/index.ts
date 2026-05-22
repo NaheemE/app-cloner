@@ -1,0 +1,13 @@
+export { default as AvatarImg } from './avatar.png';
+export { default as BlockImg } from './block.png';
+export { default as FacebookImg } from './facebook.png';
+export { default as FcLogoImg } from './fc-logo.png';
+export { default as GoogleImg } from './google.png';
+export { default as PlaceholderTextImg } from './placeholderText.jpg';
+export { default as PlayImg } from './play.png';
+export { default as PodcastImg } from './podcast.png';
+export { default as PrajasakthiImg } from './prajasakthi.png';
+export { default as QuoteImg } from './quote.png';
+export { default as QuotesImg } from './quotes.png';
+export { default as RedQuotesImg } from './redQuotes.png';
+export { default as SplashTextImg } from './splashText.png';

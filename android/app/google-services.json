@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "735237940996",
+    "project_id": "prajasakti-mobile",
+    "storage_bucket": "prajasakti-mobile.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:735237940996:android:6757d0961f0c68e2a09251",
+        "android_client_info": {
+          "package_name": "com.prajasakti_mobile"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD6_0CT1vwmPjdvrLSf0ZM9uGTlhhI4zUA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

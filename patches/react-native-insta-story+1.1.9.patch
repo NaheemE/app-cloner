@@ -1,0 +1,591 @@
+diff --git a/node_modules/react-native-insta-story/android/build/.transforms/0f46f78033246a90cab8f320210885b2/results.bin b/node_modules/react-native-insta-story/android/build/.transforms/0f46f78033246a90cab8f320210885b2/results.bin
+new file mode 100644
+index 0000000..7ed749e
+--- /dev/null
++++ b/node_modules/react-native-insta-story/android/build/.transforms/0f46f78033246a90cab8f320210885b2/results.bin
+@@ -0,0 +1 @@
++o/bundleLibRuntimeToDirDebug
+diff --git a/node_modules/react-native-insta-story/android/build/.transforms/0f46f78033246a90cab8f320210885b2/transformed/bundleLibRuntimeToDirDebug/bundleLibRuntimeToDirDebug_dex/com/reactlibrary/BuildConfig.dex b/node_modules/react-native-insta-story/android/build/.transforms/0f46f78033246a90cab8f320210885b2/transformed/bundleLibRuntimeToDirDebug/bundleLibRuntimeToDirDebug_dex/com/reactlibrary/BuildConfig.dex
+new file mode 100644
+index 0000000..877ca8e
+Binary files /dev/null and b/node_modules/react-native-insta-story/android/build/.transforms/0f46f78033246a90cab8f320210885b2/transformed/bundleLibRuntimeToDirDebug/bundleLibRuntimeToDirDebug_dex/com/reactlibrary/BuildConfig.dex differ
+diff --git a/node_modules/react-native-insta-story/android/build/.transforms/0f46f78033246a90cab8f320210885b2/transformed/bundleLibRuntimeToDirDebug/bundleLibRuntimeToDirDebug_dex/com/reactlibrary/InstaStoryManager.dex b/node_modules/react-native-insta-story/android/build/.transforms/0f46f78033246a90cab8f320210885b2/transformed/bundleLibRuntimeToDirDebug/bundleLibRuntimeToDirDebug_dex/com/reactlibrary/InstaStoryManager.dex
+new file mode 100644
+index 0000000..35fdfdd
+Binary files /dev/null and b/node_modules/react-native-insta-story/android/build/.transforms/0f46f78033246a90cab8f320210885b2/transformed/bundleLibRuntimeToDirDebug/bundleLibRuntimeToDirDebug_dex/com/reactlibrary/InstaStoryManager.dex differ
+diff --git a/node_modules/react-native-insta-story/android/build/.transforms/0f46f78033246a90cab8f320210885b2/transformed/bundleLibRuntimeToDirDebug/bundleLibRuntimeToDirDebug_dex/com/reactlibrary/InstaStoryPackage.dex b/node_modules/react-native-insta-story/android/build/.transforms/0f46f78033246a90cab8f320210885b2/transformed/bundleLibRuntimeToDirDebug/bundleLibRuntimeToDirDebug_dex/com/reactlibrary/InstaStoryPackage.dex
+new file mode 100644
+index 0000000..bd2e318
+Binary files /dev/null and b/node_modules/react-native-insta-story/android/build/.transforms/0f46f78033246a90cab8f320210885b2/transformed/bundleLibRuntimeToDirDebug/bundleLibRuntimeToDirDebug_dex/com/reactlibrary/InstaStoryPackage.dex differ
+diff --git a/node_modules/react-native-insta-story/android/build/.transforms/0f46f78033246a90cab8f320210885b2/transformed/bundleLibRuntimeToDirDebug/desugar_graph.bin b/node_modules/react-native-insta-story/android/build/.transforms/0f46f78033246a90cab8f320210885b2/transformed/bundleLibRuntimeToDirDebug/desugar_graph.bin
+new file mode 100644
+index 0000000..601f245
+Binary files /dev/null and b/node_modules/react-native-insta-story/android/build/.transforms/0f46f78033246a90cab8f320210885b2/transformed/bundleLibRuntimeToDirDebug/desugar_graph.bin differ
+diff --git a/node_modules/react-native-insta-story/android/build/.transforms/d73e3a7185c7240d57ef671a111481d9/results.bin b/node_modules/react-native-insta-story/android/build/.transforms/d73e3a7185c7240d57ef671a111481d9/results.bin
+new file mode 100644
+index 0000000..0d259dd
+--- /dev/null
++++ b/node_modules/react-native-insta-story/android/build/.transforms/d73e3a7185c7240d57ef671a111481d9/results.bin
+@@ -0,0 +1 @@
++o/classes
+diff --git a/node_modules/react-native-insta-story/android/build/.transforms/d73e3a7185c7240d57ef671a111481d9/transformed/classes/classes_dex/classes.dex b/node_modules/react-native-insta-story/android/build/.transforms/d73e3a7185c7240d57ef671a111481d9/transformed/classes/classes_dex/classes.dex
+new file mode 100644
+index 0000000..3ff3353
+Binary files /dev/null and b/node_modules/react-native-insta-story/android/build/.transforms/d73e3a7185c7240d57ef671a111481d9/transformed/classes/classes_dex/classes.dex differ
+diff --git a/node_modules/react-native-insta-story/android/build/generated/source/buildConfig/debug/com/reactlibrary/BuildConfig.java b/node_modules/react-native-insta-story/android/build/generated/source/buildConfig/debug/com/reactlibrary/BuildConfig.java
+new file mode 100644
+index 0000000..4381f65
+--- /dev/null
++++ b/node_modules/react-native-insta-story/android/build/generated/source/buildConfig/debug/com/reactlibrary/BuildConfig.java
+@@ -0,0 +1,10 @@
++/**
++ * Automatically generated file. DO NOT MODIFY
++ */
++package com.reactlibrary;
++
++public final class BuildConfig {
++  public static final boolean DEBUG = Boolean.parseBoolean("true");
++  public static final String LIBRARY_PACKAGE_NAME = "com.reactlibrary";
++  public static final String BUILD_TYPE = "debug";
++}
+diff --git a/node_modules/react-native-insta-story/android/build/intermediates/aapt_friendly_merged_manifests/debug/processDebugManifest/aapt/AndroidManifest.xml b/node_modules/react-native-insta-story/android/build/intermediates/aapt_friendly_merged_manifests/debug/processDebugManifest/aapt/AndroidManifest.xml
+new file mode 100644
+index 0000000..db0c520
+--- /dev/null
++++ b/node_modules/react-native-insta-story/android/build/intermediates/aapt_friendly_merged_manifests/debug/processDebugManifest/aapt/AndroidManifest.xml
+@@ -0,0 +1,8 @@
++<?xml version="1.0" encoding="utf-8"?>
++<!-- AndroidManifest.xml -->
++<manifest xmlns:android="http://schemas.android.com/apk/res/android"
++    package="com.reactlibrary" >
++
++    <uses-sdk android:minSdkVersion="24" />
++
++</manifest>
+\ No newline at end of file
+diff --git a/node_modules/react-native-insta-story/android/build/intermediates/aapt_friendly_merged_manifests/debug/processDebugManifest/aapt/output-metadata.json b/node_modules/react-native-insta-story/android/build/intermediates/aapt_friendly_merged_manifests/debug/processDebugManifest/aapt/output-metadata.json
+new file mode 100644
+index 0000000..99bfe68
+--- /dev/null
++++ b/node_modules/react-native-insta-story/android/build/intermediates/aapt_friendly_merged_manifests/debug/processDebugManifest/aapt/output-metadata.json
+@@ -0,0 +1,18 @@
++{
++  "version": 3,
++  "artifactType": {
++    "type": "AAPT_FRIENDLY_MERGED_MANIFESTS",
++    "kind": "Directory"
++  },
++  "applicationId": "com.reactlibrary",
++  "variantName": "debug",
++  "elements": [
++    {
++      "type": "SINGLE",
++      "filters": [],
++      "attributes": [],
++      "outputFile": "AndroidManifest.xml"
++    }
++  ],
++  "elementType": "File"
++}
+\ No newline at end of file
+diff --git a/node_modules/react-native-insta-story/android/build/intermediates/aar_metadata/debug/writeDebugAarMetadata/aar-metadata.properties b/node_modules/react-native-insta-story/android/build/intermediates/aar_metadata/debug/writeDebugAarMetadata/aar-metadata.properties
+new file mode 100644
+index 0000000..1211b1e
+--- /dev/null
++++ b/node_modules/react-native-insta-story/android/build/intermediates/aar_metadata/debug/writeDebugAarMetadata/aar-metadata.properties
+@@ -0,0 +1,6 @@
++aarFormatVersion=1.0
++aarMetadataVersion=1.0
++minCompileSdk=1
++minCompileSdkExtension=0
++minAndroidGradlePluginVersion=1.0.0
++coreLibraryDesugaringEnabled=false
+diff --git a/node_modules/react-native-insta-story/android/build/intermediates/annotation_processor_list/debug/javaPreCompileDebug/annotationProcessors.json b/node_modules/react-native-insta-story/android/build/intermediates/annotation_processor_list/debug/javaPreCompileDebug/annotationProcessors.json
+new file mode 100644
+index 0000000..9e26dfe
+--- /dev/null
++++ b/node_modules/react-native-insta-story/android/build/intermediates/annotation_processor_list/debug/javaPreCompileDebug/annotationProcessors.json
+@@ -0,0 +1 @@
++{}
+\ No newline at end of file
+diff --git a/node_modules/react-native-insta-story/android/build/intermediates/compile_library_classes_jar/debug/bundleLibCompileToJarDebug/classes.jar b/node_modules/react-native-insta-story/android/build/intermediates/compile_library_classes_jar/debug/bundleLibCompileToJarDebug/classes.jar
+new file mode 100644
+index 0000000..a3ecb57
+Binary files /dev/null and b/node_modules/react-native-insta-story/android/build/intermediates/compile_library_classes_jar/debug/bundleLibCompileToJarDebug/classes.jar differ
+diff --git a/node_modules/react-native-insta-story/android/build/intermediates/compile_r_class_jar/debug/generateDebugRFile/R.jar b/node_modules/react-native-insta-story/android/build/intermediates/compile_r_class_jar/debug/generateDebugRFile/R.jar
+new file mode 100644
+index 0000000..89780f8
+Binary files /dev/null and b/node_modules/react-native-insta-story/android/build/intermediates/compile_r_class_jar/debug/generateDebugRFile/R.jar differ
+diff --git a/node_modules/react-native-insta-story/android/build/intermediates/compile_symbol_list/debug/generateDebugRFile/R.txt b/node_modules/react-native-insta-story/android/build/intermediates/compile_symbol_list/debug/generateDebugRFile/R.txt
+new file mode 100644
+index 0000000..e69de29
+diff --git a/node_modules/react-native-insta-story/android/build/intermediates/incremental/debug/packageDebugResources/compile-file-map.properties b/node_modules/react-native-insta-story/android/build/intermediates/incremental/debug/packageDebugResources/compile-file-map.properties
+new file mode 100644
+index 0000000..c98e3b1
+--- /dev/null
++++ b/node_modules/react-native-insta-story/android/build/intermediates/incremental/debug/packageDebugResources/compile-file-map.properties
+@@ -0,0 +1 @@
++#Fri Apr 17 06:55:00 IST 2026
+diff --git a/node_modules/react-native-insta-story/android/build/intermediates/incremental/debug/packageDebugResources/merger.xml b/node_modules/react-native-insta-story/android/build/intermediates/incremental/debug/packageDebugResources/merger.xml
+new file mode 100644
+index 0000000..1aee205
+--- /dev/null
++++ b/node_modules/react-native-insta-story/android/build/intermediates/incremental/debug/packageDebugResources/merger.xml
+@@ -0,0 +1,2 @@
++<?xml version="1.0" encoding="utf-8"?>
++<merger version="3"><dataSet aapt-namespace="http://schemas.android.com/apk/res-auto" config="main$Generated" generated="true" ignore_pattern="!.svn:!.git:!.ds_store:!*.scc:.*:&lt;dir>_*:!CVS:!thumbs.db:!picasa.ini:!*~"><source path="/Users/naheem/Desktop/Faircode/prajasakti-mobile-app/node_modules/react-native-insta-story/android/src/main/res"/></dataSet><dataSet aapt-namespace="http://schemas.android.com/apk/res-auto" config="main" generated-set="main$Generated" ignore_pattern="!.svn:!.git:!.ds_store:!*.scc:.*:&lt;dir>_*:!CVS:!thumbs.db:!picasa.ini:!*~"><source path="/Users/naheem/Desktop/Faircode/prajasakti-mobile-app/node_modules/react-native-insta-story/android/src/main/res"/></dataSet><dataSet aapt-namespace="http://schemas.android.com/apk/res-auto" config="debug$Generated" generated="true" ignore_pattern="!.svn:!.git:!.ds_store:!*.scc:.*:&lt;dir>_*:!CVS:!thumbs.db:!picasa.ini:!*~"><source path="/Users/naheem/Desktop/Faircode/prajasakti-mobile-app/node_modules/react-native-insta-story/android/src/debug/res"/></dataSet><dataSet aapt-namespace="http://schemas.android.com/apk/res-auto" config="debug" generated-set="debug$Generated" ignore_pattern="!.svn:!.git:!.ds_store:!*.scc:.*:&lt;dir>_*:!CVS:!thumbs.db:!picasa.ini:!*~"><source path="/Users/naheem/Desktop/Faircode/prajasakti-mobile-app/node_modules/react-native-insta-story/android/src/debug/res"/></dataSet><dataSet aapt-namespace="http://schemas.android.com/apk/res-auto" config="generated$Generated" generated="true" ignore_pattern="!.svn:!.git:!.ds_store:!*.scc:.*:&lt;dir>_*:!CVS:!thumbs.db:!picasa.ini:!*~"><source path="/Users/naheem/Desktop/Faircode/prajasakti-mobile-app/node_modules/react-native-insta-story/android/build/generated/res/resValues/debug"/></dataSet><dataSet aapt-namespace="http://schemas.android.com/apk/res-auto" config="generated" generated-set="generated$Generated" ignore_pattern="!.svn:!.git:!.ds_store:!*.scc:.*:&lt;dir>_*:!CVS:!thumbs.db:!picasa.ini:!*~"><source path="/Users/naheem/Desktop/Faircode/prajasakti-mobile-app/node_modules/react-native-insta-story/android/build/generated/res/resValues/debug"/></dataSet><mergedItems/></merger>
+\ No newline at end of file
+diff --git a/node_modules/react-native-insta-story/android/build/intermediates/incremental/mergeDebugAssets/merger.xml b/node_modules/react-native-insta-story/android/build/intermediates/incremental/mergeDebugAssets/merger.xml
+new file mode 100644
+index 0000000..44a2414
+--- /dev/null
++++ b/node_modules/react-native-insta-story/android/build/intermediates/incremental/mergeDebugAssets/merger.xml
+@@ -0,0 +1,2 @@
++<?xml version="1.0" encoding="utf-8"?>
++<merger version="3"><dataSet config="main" ignore_pattern="!.svn:!.git:!.ds_store:!*.scc:.*:&lt;dir>_*:!CVS:!thumbs.db:!picasa.ini:!*~"><source path="/Users/naheem/Desktop/Faircode/prajasakti-mobile-app/node_modules/react-native-insta-story/android/src/main/assets"/></dataSet><dataSet config="debug" ignore_pattern="!.svn:!.git:!.ds_store:!*.scc:.*:&lt;dir>_*:!CVS:!thumbs.db:!picasa.ini:!*~"><source path="/Users/naheem/Desktop/Faircode/prajasakti-mobile-app/node_modules/react-native-insta-story/android/src/debug/assets"/></dataSet><dataSet config="generated" ignore_pattern="!.svn:!.git:!.ds_store:!*.scc:.*:&lt;dir>_*:!CVS:!thumbs.db:!picasa.ini:!*~"><source path="/Users/naheem/Desktop/Faircode/prajasakti-mobile-app/node_modules/react-native-insta-story/android/build/intermediates/shader_assets/debug/compileDebugShaders/out"/></dataSet></merger>
+\ No newline at end of file
+diff --git a/node_modules/react-native-insta-story/android/build/intermediates/incremental/mergeDebugJniLibFolders/merger.xml b/node_modules/react-native-insta-story/android/build/intermediates/incremental/mergeDebugJniLibFolders/merger.xml
+new file mode 100644
+index 0000000..5b16760
+--- /dev/null
++++ b/node_modules/react-native-insta-story/android/build/intermediates/incremental/mergeDebugJniLibFolders/merger.xml
+@@ -0,0 +1,2 @@
++<?xml version="1.0" encoding="utf-8"?>
++<merger version="3"><dataSet config="main" ignore_pattern="!.svn:!.git:!.ds_store:!*.scc:.*:&lt;dir>_*:!CVS:!thumbs.db:!picasa.ini:!*~"><source path="/Users/naheem/Desktop/Faircode/prajasakti-mobile-app/node_modules/react-native-insta-story/android/src/main/jniLibs"/></dataSet><dataSet config="debug" ignore_pattern="!.svn:!.git:!.ds_store:!*.scc:.*:&lt;dir>_*:!CVS:!thumbs.db:!picasa.ini:!*~"><source path="/Users/naheem/Desktop/Faircode/prajasakti-mobile-app/node_modules/react-native-insta-story/android/src/debug/jniLibs"/></dataSet></merger>
+\ No newline at end of file
+diff --git a/node_modules/react-native-insta-story/android/build/intermediates/incremental/mergeDebugShaders/merger.xml b/node_modules/react-native-insta-story/android/build/intermediates/incremental/mergeDebugShaders/merger.xml
+new file mode 100644
+index 0000000..6a2e4f1
+--- /dev/null
++++ b/node_modules/react-native-insta-story/android/build/intermediates/incremental/mergeDebugShaders/merger.xml
+@@ -0,0 +1,2 @@
++<?xml version="1.0" encoding="utf-8"?>
++<merger version="3"><dataSet config="main" ignore_pattern="!.svn:!.git:!.ds_store:!*.scc:.*:&lt;dir>_*:!CVS:!thumbs.db:!picasa.ini:!*~"><source path="/Users/naheem/Desktop/Faircode/prajasakti-mobile-app/node_modules/react-native-insta-story/android/src/main/shaders"/></dataSet><dataSet config="debug" ignore_pattern="!.svn:!.git:!.ds_store:!*.scc:.*:&lt;dir>_*:!CVS:!thumbs.db:!picasa.ini:!*~"><source path="/Users/naheem/Desktop/Faircode/prajasakti-mobile-app/node_modules/react-native-insta-story/android/src/debug/shaders"/></dataSet></merger>
+\ No newline at end of file
+diff --git a/node_modules/react-native-insta-story/android/build/intermediates/javac/debug/compileDebugJavaWithJavac/classes/com/reactlibrary/BuildConfig.class b/node_modules/react-native-insta-story/android/build/intermediates/javac/debug/compileDebugJavaWithJavac/classes/com/reactlibrary/BuildConfig.class
+new file mode 100644
+index 0000000..ef22f74
+Binary files /dev/null and b/node_modules/react-native-insta-story/android/build/intermediates/javac/debug/compileDebugJavaWithJavac/classes/com/reactlibrary/BuildConfig.class differ
+diff --git a/node_modules/react-native-insta-story/android/build/intermediates/javac/debug/compileDebugJavaWithJavac/classes/com/reactlibrary/InstaStoryManager.class b/node_modules/react-native-insta-story/android/build/intermediates/javac/debug/compileDebugJavaWithJavac/classes/com/reactlibrary/InstaStoryManager.class
+new file mode 100644
+index 0000000..e357728
+Binary files /dev/null and b/node_modules/react-native-insta-story/android/build/intermediates/javac/debug/compileDebugJavaWithJavac/classes/com/reactlibrary/InstaStoryManager.class differ
+diff --git a/node_modules/react-native-insta-story/android/build/intermediates/javac/debug/compileDebugJavaWithJavac/classes/com/reactlibrary/InstaStoryPackage.class b/node_modules/react-native-insta-story/android/build/intermediates/javac/debug/compileDebugJavaWithJavac/classes/com/reactlibrary/InstaStoryPackage.class
+new file mode 100644
+index 0000000..501b6e2
+Binary files /dev/null and b/node_modules/react-native-insta-story/android/build/intermediates/javac/debug/compileDebugJavaWithJavac/classes/com/reactlibrary/InstaStoryPackage.class differ
+diff --git a/node_modules/react-native-insta-story/android/build/intermediates/local_only_symbol_list/debug/parseDebugLocalResources/R-def.txt b/node_modules/react-native-insta-story/android/build/intermediates/local_only_symbol_list/debug/parseDebugLocalResources/R-def.txt
+new file mode 100644
+index 0000000..78ac5b8
+--- /dev/null
++++ b/node_modules/react-native-insta-story/android/build/intermediates/local_only_symbol_list/debug/parseDebugLocalResources/R-def.txt
+@@ -0,0 +1,2 @@
++R_DEF: Internal format may change without notice
++local
+diff --git a/node_modules/react-native-insta-story/android/build/intermediates/manifest_merge_blame_file/debug/processDebugManifest/manifest-merger-blame-debug-report.txt b/node_modules/react-native-insta-story/android/build/intermediates/manifest_merge_blame_file/debug/processDebugManifest/manifest-merger-blame-debug-report.txt
+new file mode 100644
+index 0000000..7b43461
+--- /dev/null
++++ b/node_modules/react-native-insta-story/android/build/intermediates/manifest_merge_blame_file/debug/processDebugManifest/manifest-merger-blame-debug-report.txt
+@@ -0,0 +1,8 @@
++1<?xml version="1.0" encoding="utf-8"?>
++2<!-- AndroidManifest.xml -->
++3<manifest xmlns:android="http://schemas.android.com/apk/res/android"
++4    package="com.reactlibrary" >
++5
++6    <uses-sdk android:minSdkVersion="24" />
++7
++8</manifest>
+diff --git a/node_modules/react-native-insta-story/android/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml b/node_modules/react-native-insta-story/android/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml
+new file mode 100644
+index 0000000..db0c520
+--- /dev/null
++++ b/node_modules/react-native-insta-story/android/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml
+@@ -0,0 +1,8 @@
++<?xml version="1.0" encoding="utf-8"?>
++<!-- AndroidManifest.xml -->
++<manifest xmlns:android="http://schemas.android.com/apk/res/android"
++    package="com.reactlibrary" >
++
++    <uses-sdk android:minSdkVersion="24" />
++
++</manifest>
+\ No newline at end of file
+diff --git a/node_modules/react-native-insta-story/android/build/intermediates/navigation_json/debug/extractDeepLinksDebug/navigation.json b/node_modules/react-native-insta-story/android/build/intermediates/navigation_json/debug/extractDeepLinksDebug/navigation.json
+new file mode 100644
+index 0000000..0637a08
+--- /dev/null
++++ b/node_modules/react-native-insta-story/android/build/intermediates/navigation_json/debug/extractDeepLinksDebug/navigation.json
+@@ -0,0 +1 @@
++[]
+\ No newline at end of file
+diff --git a/node_modules/react-native-insta-story/android/build/intermediates/nested_resources_validation_report/debug/generateDebugResources/nestedResourcesValidationReport.txt b/node_modules/react-native-insta-story/android/build/intermediates/nested_resources_validation_report/debug/generateDebugResources/nestedResourcesValidationReport.txt
+new file mode 100644
+index 0000000..08f4ebe
+--- /dev/null
++++ b/node_modules/react-native-insta-story/android/build/intermediates/nested_resources_validation_report/debug/generateDebugResources/nestedResourcesValidationReport.txt
+@@ -0,0 +1 @@
++0 Warning/Error
+\ No newline at end of file
+diff --git a/node_modules/react-native-insta-story/android/build/intermediates/runtime_library_classes_dir/debug/bundleLibRuntimeToDirDebug/com/reactlibrary/BuildConfig.class b/node_modules/react-native-insta-story/android/build/intermediates/runtime_library_classes_dir/debug/bundleLibRuntimeToDirDebug/com/reactlibrary/BuildConfig.class
+new file mode 100644
+index 0000000..ef22f74
+Binary files /dev/null and b/node_modules/react-native-insta-story/android/build/intermediates/runtime_library_classes_dir/debug/bundleLibRuntimeToDirDebug/com/reactlibrary/BuildConfig.class differ
+diff --git a/node_modules/react-native-insta-story/android/build/intermediates/runtime_library_classes_dir/debug/bundleLibRuntimeToDirDebug/com/reactlibrary/InstaStoryManager.class b/node_modules/react-native-insta-story/android/build/intermediates/runtime_library_classes_dir/debug/bundleLibRuntimeToDirDebug/com/reactlibrary/InstaStoryManager.class
+new file mode 100644
+index 0000000..e357728
+Binary files /dev/null and b/node_modules/react-native-insta-story/android/build/intermediates/runtime_library_classes_dir/debug/bundleLibRuntimeToDirDebug/com/reactlibrary/InstaStoryManager.class differ
+diff --git a/node_modules/react-native-insta-story/android/build/intermediates/runtime_library_classes_dir/debug/bundleLibRuntimeToDirDebug/com/reactlibrary/InstaStoryPackage.class b/node_modules/react-native-insta-story/android/build/intermediates/runtime_library_classes_dir/debug/bundleLibRuntimeToDirDebug/com/reactlibrary/InstaStoryPackage.class
+new file mode 100644
+index 0000000..501b6e2
+Binary files /dev/null and b/node_modules/react-native-insta-story/android/build/intermediates/runtime_library_classes_dir/debug/bundleLibRuntimeToDirDebug/com/reactlibrary/InstaStoryPackage.class differ
+diff --git a/node_modules/react-native-insta-story/android/build/intermediates/runtime_library_classes_jar/debug/bundleLibRuntimeToJarDebug/classes.jar b/node_modules/react-native-insta-story/android/build/intermediates/runtime_library_classes_jar/debug/bundleLibRuntimeToJarDebug/classes.jar
+new file mode 100644
+index 0000000..36f4a50
+Binary files /dev/null and b/node_modules/react-native-insta-story/android/build/intermediates/runtime_library_classes_jar/debug/bundleLibRuntimeToJarDebug/classes.jar differ
+diff --git a/node_modules/react-native-insta-story/android/build/intermediates/symbol_list_with_package_name/debug/generateDebugRFile/package-aware-r.txt b/node_modules/react-native-insta-story/android/build/intermediates/symbol_list_with_package_name/debug/generateDebugRFile/package-aware-r.txt
+new file mode 100644
+index 0000000..4a700b6
+--- /dev/null
++++ b/node_modules/react-native-insta-story/android/build/intermediates/symbol_list_with_package_name/debug/generateDebugRFile/package-aware-r.txt
+@@ -0,0 +1 @@
++com.reactlibrary
+diff --git a/node_modules/react-native-insta-story/android/build/outputs/logs/manifest-merger-debug-report.txt b/node_modules/react-native-insta-story/android/build/outputs/logs/manifest-merger-debug-report.txt
+new file mode 100644
+index 0000000..77e9e6f
+--- /dev/null
++++ b/node_modules/react-native-insta-story/android/build/outputs/logs/manifest-merger-debug-report.txt
+@@ -0,0 +1,17 @@
++-- Merging decision tree log ---
++manifest
++ADDED from /Users/naheem/Desktop/Faircode/prajasakti-mobile-app/node_modules/react-native-insta-story/android/src/main/AndroidManifest.xml:3:1-6:12
++INJECTED from /Users/naheem/Desktop/Faircode/prajasakti-mobile-app/node_modules/react-native-insta-story/android/src/main/AndroidManifest.xml:3:1-6:12
++	package
++		ADDED from /Users/naheem/Desktop/Faircode/prajasakti-mobile-app/node_modules/react-native-insta-story/android/src/main/AndroidManifest.xml:4:11-37
++		INJECTED from /Users/naheem/Desktop/Faircode/prajasakti-mobile-app/node_modules/react-native-insta-story/android/src/main/AndroidManifest.xml
++	xmlns:android
++		ADDED from /Users/naheem/Desktop/Faircode/prajasakti-mobile-app/node_modules/react-native-insta-story/android/src/main/AndroidManifest.xml:3:11-69
++uses-sdk
++INJECTED from /Users/naheem/Desktop/Faircode/prajasakti-mobile-app/node_modules/react-native-insta-story/android/src/main/AndroidManifest.xml reason: use-sdk injection requested
++INJECTED from /Users/naheem/Desktop/Faircode/prajasakti-mobile-app/node_modules/react-native-insta-story/android/src/main/AndroidManifest.xml
++INJECTED from /Users/naheem/Desktop/Faircode/prajasakti-mobile-app/node_modules/react-native-insta-story/android/src/main/AndroidManifest.xml
++	android:targetSdkVersion
++		INJECTED from /Users/naheem/Desktop/Faircode/prajasakti-mobile-app/node_modules/react-native-insta-story/android/src/main/AndroidManifest.xml
++	android:minSdkVersion
++		INJECTED from /Users/naheem/Desktop/Faircode/prajasakti-mobile-app/node_modules/react-native-insta-story/android/src/main/AndroidManifest.xml
+diff --git a/node_modules/react-native-insta-story/android/build/tmp/compileDebugJavaWithJavac/previous-compilation-data.bin b/node_modules/react-native-insta-story/android/build/tmp/compileDebugJavaWithJavac/previous-compilation-data.bin
+new file mode 100644
+index 0000000..6e85393
+Binary files /dev/null and b/node_modules/react-native-insta-story/android/build/tmp/compileDebugJavaWithJavac/previous-compilation-data.bin differ
+diff --git a/node_modules/react-native-insta-story/src/Story.tsx b/node_modules/react-native-insta-story/src/Story.tsx
+index 5edc4cf..a85ee31 100644
+--- a/node_modules/react-native-insta-story/src/Story.tsx
++++ b/node_modules/react-native-insta-story/src/Story.tsx
+@@ -188,18 +188,18 @@ export const Story = ({
+           avatarFlatListProps={avatarFlatListProps}
+         />
+       </View>
+-      <Modal
+-        style={styles.modal}
+-        isOpen={isModalOpen}
+-        onClosed={() => setIsModalOpen(false)}
+-        position="center"
+-        swipeToClose
+-        swipeArea={250}
+-        backButtonClose
+-        coverScreen={true}
+-      >
+-        {renderCube()}
+-      </Modal>
++       <Modal
++         style={styles.modal}
++         isOpen={isModalOpen}
++         onClosed={() => setIsModalOpen(false)}
++         position="center"
++         swipeToClose
++         swipeArea={250}
++         backButtonClose
++         coverScreen={true}
++       >
++         {renderCube()}
++       </Modal>
+     </Fragment>
+   );
+ };
+diff --git a/node_modules/react-native-insta-story/src/StoryCircleListItem.tsx b/node_modules/react-native-insta-story/src/StoryCircleListItem.tsx
+index c80e6d8..05d7502 100644
+--- a/node_modules/react-native-insta-story/src/StoryCircleListItem.tsx
++++ b/node_modules/react-native-insta-story/src/StoryCircleListItem.tsx
+@@ -6,15 +6,20 @@ import {
+   Text,
+   StyleSheet,
+   Platform,
++  ImageBackground,
+ } from 'react-native';
+ 
+ import { usePrevious } from './helpers/StateHelpers';
+ import { IUserStory, StoryCircleListItemProps } from './interfaces';
+ 
+ import DEFAULT_AVATAR from './assets/images/no_avatar.png';
++import { FONT_FAMILY } from '../../../src/constants';
++import { s, vs } from '../../../src/utils/scale';
++import { VisualIcon } from '../../../src/assets';
+ 
+ const StoryCircleListItem = ({
+   item,
++  index,
+   unPressedBorderColor,
+   pressedBorderColor,
+   unPressedAvatarTextColor,
+@@ -48,54 +53,65 @@ const StoryCircleListItem = ({
+   return (
+     <View style={styles.container}>
+       <TouchableOpacity
++        activeOpacity={0.8}
+         onPress={() => _handleItemPress(item)}
+-        style={[
+-          styles.avatarWrapper,
++        style={
+           {
+-            height: avatarWrapperSize,
+-            width: avatarWrapperSize,
+-          },
+-          avatarWrapperStyle,
+-          !isPressed
+-            ? {
+-                borderColor: unPressedBorderColor ?? 'red',
+-              }
+-            : {
+-                borderColor: pressedBorderColor ?? 'grey',
+-              },
+-        ]}
++            height: s(280) ,
++            width:"100%" ,
++          }}
+       >
+-        <Image
+-          style={[
++
++        <ImageBackground
++          style={
+             {
+-              height: avatarSize,
+-              width: avatarSize,
+-              borderRadius: 100,
+-            },
+-            avatarImageStyle,
+-          ]}
++              height: s(280),
++              width: "100%",
++            }}
+           source={{ uri: item.user_image }}
+           defaultSource={Platform.OS === 'ios' ? DEFAULT_AVATAR : null}
+-        />
+-      </TouchableOpacity>
+-      {showText && (
++        >
++             <View style={styles.overlay}>
++        <VisualIcon width={vs(30)} height={vs(30)} style={{alignSelf: 'flex-end'}} color='white' />
++         {showText && (
+         <Text
+-          numberOfLines={1}
+-          ellipsizeMode="tail"
+-          style={[
+-            {
+-              width: avatarWrapperSize,
+-              ...styles.text,
+-              ...avatarTextStyle,
+-            },
+-            isPressed
+-              ? { color: pressedAvatarTextColor || undefined }
+-              : { color: unPressedAvatarTextColor || undefined },
+-          ]}
++          numberOfLines={4}
++          style={{
++                color: 'white',
++                fontSize: vs(14),
++                marginTop: 5,
++                fontFamily: FONT_FAMILY.ANEK_BOLD,
++              }}
+         >
+           {item.user_name}
+         </Text>
+       )}
++          </View>
++            </ImageBackground>
++
++        {/* <View style={{
++          position: 'absolute',
++    top: -6,
++    left: 10,
++    backgroundColor: '#FFE600',
++    borderRadius: 10,
++    width: 60,
++  }}>
++                  <Text style={{
++     fontSize:35,
++     fontFamily: FONT_FAMILY.ANEK_MEDIUM,
++     color: '#333',
++     alignSelf: 'center',
++   }}>
++                    {index + 1 < 10 ? `0${index + 1}` : index + 1}
++                  </Text>
++                </View> */}
++      </TouchableOpacity>
++      <TouchableOpacity
++        onPress={() => _handleItemPress(item)}
++      >
++
++     </TouchableOpacity>
+     </View>
+   );
+ };
+@@ -104,9 +120,19 @@ export default StoryCircleListItem;
+ 
+ const styles = StyleSheet.create({
+   container: {
+-    marginVertical: 5,
+-    marginRight: 10,
++    marginBottom: 20,
++    marginHorizontal: 10,
++    flex:1,
++    borderRadius: 10,
++    overflow: 'hidden',
+   },
++    overlay: {
++      backgroundColor: 'rgba(0, 0, 0, 0.5)',
++      padding: 15,
++      width: '100%',
++      height: s(280),
++      justifyContent: 'space-between',
++    },
+   avatarWrapper: {
+     borderWidth: 2,
+     justifyContent: 'center',
+@@ -123,4 +149,35 @@ const styles = StyleSheet.create({
+     alignItems: 'center',
+     fontSize: 11,
+   },
++  mainArticleImage: {
++        width: '100%',
++        height: 200,
++        borderRadius: 10,
++      },
++      mainOverlay: {
++        position: 'absolute',
++        height: 200,
++        width: '100%',
++        backgroundColor: 'rgba(0, 0, 0, 0.5)',
++        padding: 10,
++        borderRadius: 5,
++        justifyContent: 'space-between',
++      },
++      mainArticleNumber: {
++        color: '#000',
++        fontSize: 35,
++        fontWeight: '400',
++        alignSelf: 'center',
++      },
++      mainArticleTitle: {
++        color: '#fff',
++        fontSize: 18,
++        marginTop: 5,
++        fontWeight: '600',
++      },
++      mainOverlayText: {
++        backgroundColor: '#FFE600',
++        maxWidth: 60,
++        borderRadius: 10,
++      },
+ });
+diff --git a/node_modules/react-native-insta-story/src/StoryCircleListView.tsx b/node_modules/react-native-insta-story/src/StoryCircleListView.tsx
+index 550c65c..bfcf5a6 100644
+--- a/node_modules/react-native-insta-story/src/StoryCircleListView.tsx
++++ b/node_modules/react-native-insta-story/src/StoryCircleListView.tsx
+@@ -21,10 +21,11 @@ const StoryCircleListView = ({
+     <FlatList
+       keyExtractor={(_item, index) => index.toString()}
+       data={data}
+-      horizontal
+-      style={styles.paddingLeft}
++      // horizontal
+       showsVerticalScrollIndicator={false}
+       showsHorizontalScrollIndicator={false}
++      numColumns={2}
++        contentContainerStyle={{paddingHorizontal: 10}}
+       ListFooterComponent={<View style={styles.footer} />}
+       renderItem={({ item, index }) => (
+         <StoryCircleListItem
+@@ -37,6 +38,7 @@ const StoryCircleListView = ({
+           unPressedAvatarTextColor={unPressedAvatarTextColor}
+           pressedAvatarTextColor={pressedAvatarTextColor}
+           item={item}
++          index={index}
+           showText={showText}
+           avatarTextStyle={avatarTextStyle}
+           avatarImageStyle={avatarImageStyle}
+diff --git a/node_modules/react-native-insta-story/src/StoryListItem.tsx b/node_modules/react-native-insta-story/src/StoryListItem.tsx
+index 80f3d29..18332b6 100644
+--- a/node_modules/react-native-insta-story/src/StoryListItem.tsx
++++ b/node_modules/react-native-insta-story/src/StoryListItem.tsx
+@@ -11,6 +11,7 @@ import {
+   View,
+   Platform,
+   SafeAreaView,
++  StatusBar,
+ } from 'react-native';
+ import GestureRecognizer from 'react-native-swipe-gestures';
+ 
+@@ -352,11 +353,12 @@ const styles = StyleSheet.create({
+   flexRowCenter: {
+     flexDirection: 'row',
+     alignItems: 'center',
++
+   },
+   image: {
+     width: width,
+     height: height,
+-    resizeMode: 'cover',
++    resizeMode: 'contain',
+   },
+   backgroundContainer: {
+     position: 'absolute',
+@@ -376,7 +378,7 @@ const styles = StyleSheet.create({
+   },
+   animationBarContainer: {
+     flexDirection: 'row',
+-    paddingTop: 10,
++    paddingVertical: 10,
+     paddingHorizontal: 10,
+   },
+   animationBackground: {
+@@ -401,6 +403,7 @@ const styles = StyleSheet.create({
+     fontWeight: 'bold',
+     color: 'white',
+     paddingLeft: 10,
++    flex:1
+   },
+   closeIconContainer: {
+     alignItems: 'center',
+@@ -417,7 +420,8 @@ const styles = StyleSheet.create({
+     right: 0,
+     left: 0,
+     alignItems: 'center',
+-    bottom: Platform.OS == 'ios' ? 20 : 50,
++    bottom: 50,
++    paddingHorizontal: 10,
+   },
+   whiteText: {
+     color: 'white',
+diff --git a/node_modules/react-native-insta-story/src/interfaces/index.ts b/node_modules/react-native-insta-story/src/interfaces/index.ts
+index 89b9d5f..3326c76 100644
+--- a/node_modules/react-native-insta-story/src/interfaces/index.ts
++++ b/node_modules/react-native-insta-story/src/interfaces/index.ts
+@@ -98,6 +98,7 @@ export interface StoryCircleListViewProps extends SharedCircleListProps {
+ 
+ export interface StoryCircleListItemProps extends SharedCircleListProps {
+   item: IUserStory;
++  index:number
+ }
+ 
+ // TODO: add JSDoc comments where necessary

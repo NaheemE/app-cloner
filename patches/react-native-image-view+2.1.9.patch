@@ -1,0 +1,13 @@
+diff --git a/node_modules/react-native-image-view/src/ImageView.js b/node_modules/react-native-image-view/src/ImageView.js
+index f0c1992..3e72017 100644
+--- a/node_modules/react-native-image-view/src/ImageView.js
++++ b/node_modules/react-native-image-view/src/ImageView.js
+@@ -210,7 +210,7 @@ export default class ImageView extends Component<PropsType, StateType> {
+     }
+ 
+     componentWillUnmount() {
+-        Dimensions.removeEventListener('change', this.onChangeDimension);
++        // Dimensions.reomoval('change', this.onChangeDimension);
+ 
+         if (this.glideAlwaysTimer) {
+             clearTimeout(this.glideAlwaysTimer);

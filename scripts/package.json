@@ -1,0 +1,11 @@
+{
+  "name": "prajasakti-app-cloner",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "chalk": "^5.6.2",
+    "jimp": "^1.6.1",
+    "ora": "^9.4.0"
+  }
+}
